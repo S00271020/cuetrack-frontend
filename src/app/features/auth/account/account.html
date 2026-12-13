@@ -1,0 +1,14 @@
+<h2>Account</h2>
+
+@if (loading()) {
+  <p role="status">Loading your account…</p>
+} @else if (errorMessage()) {
+  <p role="alert">{{ errorMessage() }}</p>
+} @else if (user(); as account) {
+  <dl>
+    <dt>Name</dt>
+    <dd>{{ account.name }}</dd>
+    <dt>Email</dt>
+    <dd>{{ account.email }}</dd>
+  </dl>
+}

@@ -1,0 +1,25 @@
+<h2>Log in</h2>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <mat-form-field appearance="outline">
+    <mat-label>Email</mat-label>
+    <input matInput type="email" autocomplete="username" formControlName="email" />
+    <mat-error>Enter a valid email address of at most 100 characters.</mat-error>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Password</mat-label>
+    <input matInput type="password" autocomplete="current-password" formControlName="password" />
+    <mat-error>Enter a password of at most 64 characters.</mat-error>
+  </mat-form-field>
+
+  @if (errorMessage()) {
+    <p role="alert">{{ errorMessage() }}</p>
+  }
+
+  <button mat-flat-button type="submit" [disabled]="submitting()">
+    {{ submitting() ? 'Logging in…' : 'Log in' }}
+  </button>
+</form>
+
+<p>New to CueTrack? <a routerLink="/register">Create an account</a>.</p>

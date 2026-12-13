@@ -16,5 +16,6 @@ h1 {
 p {
   color: #bfc9c4;
   line-height: 1.6;
-  font-size: 1.5rem;
+  max-width: 68ch;
+  font-size: clamp(1rem, 2vw, 1.2rem);
 }

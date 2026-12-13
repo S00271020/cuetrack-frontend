@@ -2,7 +2,7 @@
 @if (loading()) {
   <p>Loading opponent…</p>
 }
-<form [formGroup]="form" (ngSubmit)="onSubmit()">
+<form class="stacked-form" [formGroup]="form" (ngSubmit)="onSubmit()">
   <mat-form-field appearance="outline">
     <mat-label>Name</mat-label>
     <input matInput formControlName="name" />

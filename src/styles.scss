@@ -36,4 +36,27 @@ body {
   margin: 0;
   height: 100%;
 }
+
+// Keep Material fields stacked and readable on both narrow and wide screens.
+.stacked-form {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 32rem;
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+  border: 1px solid #444;
+  border-radius: 0.75rem;
+  background: #2b2b2b;
+}
+
+.stacked-form mat-form-field {
+  width: 100%;
+  min-width: 0;
+}
+
+.stacked-form p[role='alert'] {
+  margin: 0 0 0.5rem;
+}
 /* You can add global styles to this file, and also import other style files */
